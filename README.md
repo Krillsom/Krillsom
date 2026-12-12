@@ -29,7 +29,3 @@ Sobre todo me gusta centrarme en la arquitectura de las cosas que hago
 - Explorando herramientas y frameworks modernos para desarrollo **full stack**.
 
 ---
-
-## Contacto
-- [kevinjchic@gmail.com](kevinjchic@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/kevin-jorge-chi-cruzatt)
