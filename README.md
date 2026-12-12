@@ -1,5 +1,3 @@
-# Kevin Chi
-
 **Estudiante de Ingeniería de Software** con enfoque en desarrollo **backend** y **ciberseguridad**.  
 Sobre todo me gusta centrarme en la arquitectura de las cosas que hago
 
